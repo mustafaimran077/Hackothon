@@ -1,0 +1,115 @@
+{
+  "branches": [
+    {
+      "id": "2",
+      "name": "Karachi Branch",
+      "location": "Karachi",
+      "managerId": "branch_khi",
+      "inventory": {
+        "chicken": 83,
+        "beef": 53,
+        "mutton": 31,
+        "bread": 201,
+        "fries": 149
+      }
+    },
+    {
+      "id": 1756296333467,
+      "name": "Peshawar Branch",
+      "location": "Peshawar",
+      "managerId": "branch_peshawar",
+      "inventory": {
+        "chicken": 40,
+        "beef": 20,
+        "mutton": 15,
+        "bread": 120,
+        "fries": 100
+      }
+    },
+    {
+      "id": 1756308482537,
+      "name": "Lahore Branch",
+      "inventory": {}
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "name": "Ali Khan",
+      "designation": "Manager",
+      "branchId": 2
+    },
+    {
+      "id": 2,
+      "name": "Sara Ahmed",
+      "designation": "Cashier",
+      "branchId": 2
+    },
+    {
+      "id": 3,
+      "name": "Mustafa",
+      "designation": "Cashier",
+      "branchId": 1756296333467
+    },
+    {
+      "id": 1756304076550,
+      "name": "mustaa",
+      "designation": "manager",
+      "branchId": 2
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Zinger Burger",
+      "price": 450,
+      "stock": 2
+    },
+    {
+      "id": 2,
+      "name": "Fries",
+      "price": 150,
+      "stock": 5
+    },
+    {
+      "id": 3,
+      "name": "Chicken Piece",
+      "price": 220,
+      "stock": 3
+    },
+    {
+      "id": 4,
+      "name": "Cold Drink",
+      "price": 100,
+      "stock": 2
+    }
+  ],
+  "offers": [
+    {
+      "id": 1,
+      "title": "20% OFF on Family Meals",
+      "discount": 20
+    },
+    {
+      "id": 2,
+      "title": "Buy 1 Get 1 Free Zinger",
+      "discount": 50
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": "user123",
+      "branchId": 1,
+      "product": "Zinger Burger",
+      "quantity": 2
+    },
+    {
+      "id": 2,
+      "userId": "user456",
+      "branchId": 2,
+      "product": "Fries",
+      "quantity": 3
+    }
+  ]
+}
